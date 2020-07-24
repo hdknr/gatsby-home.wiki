@@ -41,6 +41,22 @@ VSCode:
 
 - [vscode-styled-components](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components)
 
+## PurgeCSS
+
+- [PurgeCSS](https://purgecss.com/)
+- [gatsby-plugin-purgecss](https://github.com/anantoghosh/gatsby-plugin-purgecss)
+
+~~~zsh
+% npm i -S purgecss gatsby-plugin-purgecss
+npm WARN @pmmmwh/react-refresh-webpack-plugin@0.3.3 requires a peer of react-refresh@^0.8.2 but none is installed. You must install peer dependencies yourself.
+npm WARN acorn-dynamic-import@4.0.0 requires a peer of acorn@^6.0.0 but none is installed. You must install peer dependencies yourself.
+npm WARN relay-compiler@10.0.0 requires a peer of graphql@^15.0.0 but none is installed. You must install peer dependencies yourself.
+
++ purgecss@2.3.0
++ gatsby-plugin-purgecss@5.0.0
+added 6 packages from 4 contributors, updated 1 package and audited 2080 packages in 7.407s
+~~~
+
 ## Links
 
 - https://github.com/hdknr/gatsby-home/pull/2
