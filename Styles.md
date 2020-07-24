@@ -16,6 +16,21 @@ npm WARN relay-compiler@10.0.0 requires a peer of graphql@^15.0.0 but none is in
 added 26 packages from 52 contributors, updated 1 package and audited 2049 packages in 9.131s
 ~~~
 
+## Emotion + Styled-Components + TailwindCSS
+
+~~~zsh
+% npm i -S @emotion/core @emotion/styled gatsby-plugin-emotion tailwind.macro@next
+npm WARN @pmmmwh/react-refresh-webpack-plugin@0.3.3 requires a peer of react-refresh@^0.8.2 but none is installed. You must install peer dependencies yourself.
+npm WARN acorn-dynamic-import@4.0.0 requires a peer of acorn@^6.0.0 but none is installed. You must install peer dependencies yourself.
+npm WARN relay-compiler@10.0.0 requires a peer of graphql@^15.0.0 but none is installed. You must install peer dependencies yourself.
+
++ tailwind.macro@1.0.0-alpha.10
++ @emotion/core@10.0.28
++ gatsby-plugin-emotion@4.3.10
++ @emotion/styled@10.0.27
+added 23 packages from 7 contributors and audited 2072 packages in 12.858s
+~~~
+
 ## Links
 
 - https://github.com/hdknr/gatsby-home/pull/2
