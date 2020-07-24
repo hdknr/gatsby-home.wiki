@@ -18,6 +18,12 @@ added 26 packages from 52 contributors, updated 1 package and audited 2049 packa
 
 ## Emotion + Styled-Components + TailwindCSS
 
+- [@emotion/core](https://github.com/emotion-js/emotion/tree/master/packages/core)
+- [@emotion/styled](https://github.com/emotion-js/emotion/tree/master/packages/styled)
+- [gatsby-plugin-emotion](https://www.gatsbyjs.org/packages/gatsby-plugin-emotion/)
+- [An Efficient React + TailwindCSS + Styled Components Workflow](https://dev.to/dbshanks/an-efficient-react-tailwindcss-styled-components-workflow-458m)
+- [tailwind.macro@next](https://www.npmjs.com/package/tailwind.macro)
+
 ~~~zsh
 % npm i -S @emotion/core @emotion/styled gatsby-plugin-emotion tailwind.macro@next
 npm WARN @pmmmwh/react-refresh-webpack-plugin@0.3.3 requires a peer of react-refresh@^0.8.2 but none is installed. You must install peer dependencies yourself.
