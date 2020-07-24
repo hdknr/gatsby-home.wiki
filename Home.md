@@ -37,6 +37,7 @@ updated 19 packages in 21.314s
 
 - [new](https://www.gatsbyjs.org/docs/gatsby-cli/#new)
 - https://github.com/gatsbyjs/gatsby-starter-hello-world
+- [gatsby-new tree](https://github.com/hdknr/gatsby-home/tree/gatsby-new)
 
 ~~~zsh
 % npx gatsby new gatsby-home https://github.com/gatsbyjs/gatsby-starter-hello-world
