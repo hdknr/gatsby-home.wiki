@@ -22,3 +22,7 @@ npm WARN relay-compiler@10.0.0 requires a peer of graphql@^15.0.0 but none is in
 + typescript@3.9.7
 added 134 packages from 138 contributors, updated 7 packages and audited 2024 packages in 18.823s
 ~~~
+
+## Links
+
+- https://github.com/hdknr/gatsby-home/pull/1
