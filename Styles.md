@@ -9,3 +9,7 @@ npm WARN relay-compiler@10.0.0 requires a peer of graphql@^15.0.0 but none is in
 + tailwindcss@1.5.2
 added 26 packages from 52 contributors, updated 1 package and audited 2049 packages in 9.131s
 ~~~
+
+## Links
+
+- https://github.com/hdknr/gatsby-home/pull/2
