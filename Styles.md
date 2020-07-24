@@ -171,3 +171,4 @@ Removed Selectors:  [
 ## Links
 
 - https://github.com/hdknr/gatsby-home/pull/2
+- https://github.com/hdknr/gatsby-home/tree/gatsby-styling
