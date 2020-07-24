@@ -26,3 +26,4 @@ added 134 packages from 138 contributors, updated 7 packages and audited 2024 pa
 ## Links
 
 - https://github.com/hdknr/gatsby-home/pull/1
+- https://github.com/hdknr/gatsby-home/tree/gatsby-typescript
