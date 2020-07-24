@@ -33,7 +33,7 @@ npm WARN acorn-dynamic-import@4.0.0 requires a peer of acorn@^6.0.0 but none is 
 updated 19 packages in 21.314s
 ~~~
 
-## Start
+## New
 
 - [new](https://www.gatsbyjs.org/docs/gatsby-cli/#new)
 - https://github.com/gatsbyjs/gatsby-starter-hello-world
@@ -101,6 +101,35 @@ Your new Gatsby site has been successfully bootstrapped. Start developing it by 
 
   cd gatsby-home
   gatsby develop
+~~~
+
+structure:
+
+
+~~~zsh
+% tree -I "node_modules" 
+.
+├── LICENSE
+├── README.md
+├── gatsby-config.js
+├── package-lock.json
+├── package.json
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── page-data
+│   │   ├── dev-404-page
+│   │   │   └── page-data.json
+│   │   └── index
+│   │       └── page-data.json
+│   └── static
+├── src
+│   └── pages
+│       └── index.js
+└── static
+    └── favicon.ico
+
+8 directories, 11 files
 ~~~
 
 ## Develop
