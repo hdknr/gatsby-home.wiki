@@ -35,6 +35,9 @@ updated 19 packages in 21.314s
 
 ## Start
 
+- [new](https://www.gatsbyjs.org/docs/gatsby-cli/#new)
+- https://github.com/gatsbyjs/gatsby-starter-hello-world
+
 ~~~zsh
 % npx gatsby new gatsby-home https://github.com/gatsbyjs/gatsby-starter-hello-world
 info Creating new site from git: https://github.com/gatsbyjs/gatsby-starter-hello-world.git
@@ -98,4 +101,43 @@ Your new Gatsby site has been successfully bootstrapped. Start developing it by 
 
   cd gatsby-home
   gatsby develop
+~~~
+
+## Develop
+
+~~~zsh
+% gatsby develop
+success open and validate gatsby-configs - 0.014s
+success load plugins - 0.032s
+success onPreInit - 0.003s
+success initialize cache - 0.007s
+success copy gatsby files - 0.043s
+success onPreBootstrap - 0.013s
+success createSchemaCustomization - 0.005s
+success source and transform nodes - 0.017s
+success building schema - 0.121s
+success createPages - 0.002s
+success createPagesStatefully - 0.041s
+success updating schema - 0.018s
+success onPreExtractQueries - 0.002s
+success extract queries from components - 0.063s
+success write out redirect data - 0.003s
+success onPostBootstrap - 0.001s
+info bootstrap finished - 2.389s
+success run page queries - 0.022s - 2/2 89.00/s
+success write out requires - 0.004s
+⠀
+You can now view gatsby-starter-hello-world in the browser.
+⠀
+  http://localhost:8000/
+⠀
+View GraphiQL, an in-browser IDE, to explore your site's data and schema
+⠀
+  http://localhost:8000/___graphql
+⠀
+Note that the development build is not optimized.
+To create a production build, use gatsby build
+⠀
+success Building development bundle - 3.190s
+success Re-building development bundle - 0.036s
 ~~~
