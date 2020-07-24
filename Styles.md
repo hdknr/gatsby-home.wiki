@@ -37,6 +37,10 @@ npm WARN relay-compiler@10.0.0 requires a peer of graphql@^15.0.0 but none is in
 added 23 packages from 7 contributors and audited 2072 packages in 12.858s
 ~~~
 
+VSCode:
+
+- [vscode-styled-components](https://marketplace.visualstudio.com/items?itemName=jpoissonnier.vscode-styled-components)
+
 ## Links
 
 - https://github.com/hdknr/gatsby-home/pull/2
