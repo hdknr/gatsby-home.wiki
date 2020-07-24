@@ -105,6 +105,8 @@ Your new Gatsby site has been successfully bootstrapped. Start developing it by 
 
 ## Develop
 
+- [deveop](https://www.gatsbyjs.org/docs/gatsby-cli/#develop)
+
 ~~~zsh
 % gatsby develop
 success open and validate gatsby-configs - 0.014s
