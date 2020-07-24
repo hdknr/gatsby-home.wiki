@@ -1,3 +1,9 @@
+## Tailwind CSS + PostCSS
+
+- [tailwindcss](https://tailwindcss.com/)
+- [postcss](https://postcss.org/)
+- [gatsby-plugin-postcss](https://github.com/gatsbyjs/gatsby/tree/master/packages/gatsby-plugin-postcss)
+
 ~~~zsh
 % npm i -S tailwindcss postcss gatsby-plugin-postcss
 npm WARN @pmmmwh/react-refresh-webpack-plugin@0.3.3 requires a peer of react-refresh@^0.8.2 but none is installed. You must install peer dependencies yourself.
