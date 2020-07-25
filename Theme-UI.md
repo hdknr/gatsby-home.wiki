@@ -1,4 +1,5 @@
-## Gatsby Recipes: Add Theme UI
+## [Gatsby Recipes](Gatsby-Recipes) : Add Theme UI
+
 
 ~~~
 Setup Theme UI
