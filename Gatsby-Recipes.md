@@ -7,6 +7,7 @@
 
 ## Receipes
 
+- [TypeScript](TypeScript)
 - [Styled-Components](Styled-Components)
 - [React Helmet](React-Helmet)
 - [Theme UI](Theme-UI)
