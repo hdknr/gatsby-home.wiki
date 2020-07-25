@@ -46,3 +46,10 @@ Select a recipe to run
   Add Preact
   Add GitLab CI/CD
 ~~~
+
+~~~
+Setup Gatsby with Tailwind CSS
+
+Tailwind CSS (​https://tailwindcss.com/​) is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs without any annoying opinio
+nated styles you have to fight to override.
+~~~
