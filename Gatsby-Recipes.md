@@ -706,3 +706,18 @@ The recipe finished successfully!
 ✅ Installed gatsby-plugin-react-helmet in gatsby-config.js
 ✅ Wrote file src/components/seo.js
 ~~~
+
+### @types/react-helmet
+
+~~~zsh
+% npm install --save @types/react-helmet
+~~~
+
+seo.js -> set.tsx:
+
+~~~zsh
+% npm install --global js-to-ts-converter
+% nodenv rehash
+% js-to-ts-converter  src/components
+~~~
+
