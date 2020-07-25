@@ -117,3 +117,23 @@ The recipe finished successfully!
 ✅ Wrote script test to your package.json
 ✅ Wrote script test:watch to your package.json
 ~~~
+
+## Test
+
+~~~zsh
+% gatsby clean; npm run test
+info Deleting .cache, public
+info Successfully deleted directories
+
+> gatsby-starter-hello-world@0.1.0 test /Users/hdknr/Documents/Dropbox/Projects/sample/gatsby-home
+> jest
+
+ PASS  src/jest-example/sum.test.js
+  ✓ adds 1 + 2 to equal 3 (2 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        0.834 s, estimated 1 s
+Ran all test suites.
+~~~
