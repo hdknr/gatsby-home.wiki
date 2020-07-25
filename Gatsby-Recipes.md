@@ -5,7 +5,7 @@
 
 - https://github.com/hdknr/gatsby-home/pull/3
 
-## Receipes
+## Recipes
 
 - [TypeScript](TypeScript)
 - [Styled-Components](Styled-Components)
