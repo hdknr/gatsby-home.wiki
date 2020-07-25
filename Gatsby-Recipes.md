@@ -66,3 +66,40 @@ NPMPackage:
 NPMPackage:
  * Install gatsby-plugin-postcss@latest
 ~~~
+
+~~~
+
+Step 1
+Install necessary NPM packages
+
+✅ Installed NPM package tailwindcss@1.5.2
+✅ Installed NPM package gatsby-plugin-postcss@2.3.11
+
+
+
+
+
+
+
+
+Step 2 / 3
+Install necessary Gatsby Plugins
+
+Proposed changes
+
+GatsbyPlugin:
+ * Install gatsby-plugin-postcss in gatsby-config.js
+---
+- Original  - 1
++ Modified  + 0
+
+@@ -3,7 +3,6 @@
+   *
+   * See: https://www.gatsbyjs.org/docs/gatsby-config/
+   */
+-
+  module.exports = {
+    /* Your site config here */
+    plugins: [
+---
+~~~
