@@ -23,6 +23,117 @@ npm WARN relay-compiler@10.0.0 requires a peer of graphql@^15.0.0 but none is in
 added 134 packages from 138 contributors, updated 7 packages and audited 2024 packages in 18.823s
 ~~~
 
+
+## [Gatsby Recipes](Gatsby-Recipes): Add TypeScript
+
+~~~
+Setup TypeScript
+
+This recipe helps you start developing with the popular TypeScript language.
+
+Step 1 / 4
+Install necessary NPM packages
+
+Proposed changes
+
+NPMPackage:
+ * Install typescript@latest
+
+NPMPackage:
+ * Install gatsby-plugin-typescript@latest
+
+NPMPackage:
+ * Install @typescript-eslint/parser@latest
+
+NPMPackage:
+ * Install @typescript-eslint/eslint-plugin@latest
+
+
+Step 2 / 4
+Install the plugin gatsby-plugin-typescript in your gatsby-config.js.
+
+Proposed changes
+
+GatsbyPlugin:
+ * Install gatsby-plugin-typescript in gatsby-config.js
+---
+- Original  - 7
++ Modified  + 1
+
+@@ -6,13 +6,7 @@
+  module.exports = {
+    /* Your site config here */
+    plugins: [
+-     {
+-       resolve: `gatsby-plugin-typescript`,
+-       options: {
+-         isTSX: true,
+-         allExtensions: true,
+-       },
+-     },
++     "gatsby-plugin-typescript",
+      {
+        resolve: `gatsby-plugin-graphql-codegen`,
+        options: {
+---
+
+Add a tsconfig.json file to control how TypeScript processes your code.
+
+Proposed changes
+
+File:
+ * Write tsconfig.json
+---
+- Original  -  1
++ Modified  + 13
+
+  {
++   "include": ["./src/**/*"],
+    "compilerOptions": {
++     "target": "esnext",
++     "module": "commonjs",
++     "lib": ["dom", "es2017"],
++     // "allowJs": true,
++     // "checkJs": true,
++     "jsx": "react",
+      "strict": true,
+      "esModuleInterop": true,
+-     "jsx": "react"
++     "experimentalDecorators": true,
++     "emitDecoratorMetadata": true,
++     "noEmit": true,
++     "skipLibCheck": true,
++     "noImplicitAny": false,
++     "resolveJsonModule": true
+    }
+  }
+
+---
+Step 3
+Add a tsconfig.json file to control how TypeScript processes your code.
+
+✅ Wrote file tsconfig.json
+
+Step 4 / 4
+TypeScript is now setup!
+
+You can now add TypeScript code, components, and pages in your sites src directory.
+
+
+---
+
+
+The recipe finished successfully!
+
+✅ Installed NPM package typescript@3.9.7
+✅ Installed NPM package gatsby-plugin-typescript@2.4.16
+✅ Installed NPM package @typescript-eslint/parser@3.7.0
+✅ Installed NPM package @typescript-eslint/eslint-plugin@3.7.0
+✅ Installed gatsby-plugin-typescript in gatsby-config.js
+✅ Wrote file tsconfig.json
+~~~
+
+
 ## Links
 
 - https://github.com/hdknr/gatsby-home/pull/1
