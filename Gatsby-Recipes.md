@@ -5,6 +5,8 @@
 
 - https://github.com/hdknr/gatsby-home/pull/3
 
+## Add Tailwind
+
 ~~~zsh
 % gatsby recipes
 
@@ -95,6 +97,56 @@ GatsbyPlugin:
   module.exports = {
     /* Your site config here */
     plugins: [
+---
+~~~
+
+~~~
+File:
+ * Write tailwind.config.js
+---
+- Original  -  1
++ Modified  + 11
+
+- module.exports = {}
++ module.exports = {
++   purge: [
++     './src/**/*.js',
++   ],
++   theme: {
++     extend: {}
++   },
++   variants: {},
++   plugins: []
++ }
++
+---
+
+File:
+ * Write src/styles/tailwind.css
+---
+- Original  - 0
++ Modified  + 5
+
++ @tailwind base;
++
++ @tailwind components;
++
++ @tailwind utilities;
+---
+
+File:
+ * Write src/pages/usingtailwind.js
+---
+- Original  - 0
++ Modified  + 7
+
++ import React from 'react'
++ import '../styles/tailwind.css'
++
++ export default () => (
++   <h1 className="text-3xl">This is a 3xl text</h1>
++ )
++
 ---
 ~~~
 
