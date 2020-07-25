@@ -5,6 +5,10 @@
 
 - https://github.com/hdknr/gatsby-home/pull/3
 
+## Receipes
+
+- [Theme UI](Theme-UI)
+
 ## Add Tailwind
 
 ~~~zsh
